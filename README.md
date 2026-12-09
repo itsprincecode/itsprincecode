@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/Modern Full-Stack Developer Portfolio Banner.png" alt="Prince Maurya — Frontend Developer" width="100%" style="border: 3px solid #006aff; border-radius: 30px; padding: 5px; " />
+<img src="./Modern Full-Stack Developer Portfolio Banner.png" alt="Prince Maurya — Frontend Developer" width="100%" style="border: 3px solid #006aff; border-radius: 30px; padding: 5px; " />
 
 <a href="https://github.com/itsprincecode">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Frontend+Developer;Building+with+React+%26+TypeScript;Learning+Next.js;Turning+ideas+into+web+experiences" alt="Typing introduction" />
